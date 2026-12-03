@@ -11,7 +11,6 @@ export default defineConfig(
     'build/**',
     'next-env.d.ts',
     '.source/**',
-    'graphify-out/**',
   ]),
   configs.recommended,
   {
